@@ -1,0 +1,46 @@
+<?php
+
+/**
+ * CSSとJavaScriptの読み込み
+ */
+function add_files()
+{
+  define("TEMPLATE_DIRE", get_template_directory_uri());
+  define("TEMPLATE_PATH", get_template_directory());
+
+
+  function wp_css($css_name, $file_path, $array = array())
+  {
+    if (!strpos($file_path, '//')) {
+      wp_enqueue_style($css_name, TEMPLATE_DIRE . $file_path, $array, date('YmdGis', filemtime(TEMPLATE_PATH . $file_path)));
+    } else {
+      wp_enqueue_style($css_name, $file_path, $array);
+    }
+  }
+  function wp_script($script_name, $file_path, $array = array(), $bool = true)
+  {
+    if (!strpos($file_path, '//')) {
+      wp_enqueue_script($script_name, TEMPLATE_DIRE . $file_path, $array, date('YmdGis', filemtime(TEMPLATE_PATH . $file_path)), $bool);
+    } else {
+      wp_enqueue_script($script_name, $file_path, $array, false, $bool);
+    }
+  }
+
+  wp_script('bundle-js', '/assets/js/bundle.js');
+  wp_css('style-css', '/assets/css/style.css');
+
+
+  $translation_array = array(
+    'templateUrl' => get_stylesheet_directory_uri(),
+    'post_id' => get_the_ID()
+  );
+  //after wp_enqueue_script
+  wp_localize_script('bundle-js', 'tempData', $translation_array);
+}
+add_action('wp_enqueue_scripts', 'add_files', 1);
+
+function enqueue_block_editor_default_styles()
+{
+  wp_enqueue_style('wp-block-library'); // Core block library CSS
+}
+add_action('wp_enqueue_scripts', 'enqueue_block_editor_default_styles');
