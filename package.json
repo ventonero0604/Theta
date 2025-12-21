@@ -1,0 +1,11 @@
+{
+  "name": "custom-template",
+  "version": "1.0.0",
+  "scripts": {
+    "sass": "sass assets/scss/columns.scss assets/css/columns.css",
+    "sass:watch": "sass --watch assets/scss/columns.scss assets/css/columns.css"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
+}

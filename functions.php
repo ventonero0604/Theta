@@ -18,6 +18,7 @@ $function_files = [
   '/functions/blocks.php',
   '/functions/archive.php',
   '/functions/ajax-handler.php',
+  '/functions/custom-post-types.php',
 ];
 
 foreach ($function_files as $file) {

@@ -29,6 +29,29 @@ function add_files()
   wp_script('bundle-js', '/assets/js/bundle.js');
   wp_css('style-css', '/assets/css/style.css');
 
+  // コラム詳細・一覧ページでのみ columns.css を読み込む
+  $should_load_columns_css = (
+      is_singular('post') ||
+      is_singular('column') ||
+      is_post_type_archive('post') ||
+      is_post_type_archive('column') ||
+      is_home() ||
+      get_query_var('post_type') === 'column' || // ページネーション対応
+      is_tax('column_tag') // コラムタグアーカイブ対応
+  );
+
+  // デバッグ情報（一時的）
+  if (current_user_can('administrator')) {
+    echo '<!-- DEBUG CSS: Should load columns.css: ' . ($should_load_columns_css ? 'YES' : 'NO') . ' -->';
+    echo '<!-- DEBUG CSS: is_post_type_archive(column): ' . (is_post_type_archive('column') ? 'YES' : 'NO') . ' -->';
+    echo '<!-- DEBUG CSS: get_query_var(post_type): ' . get_query_var('post_type') . ' -->';
+    echo '<!-- DEBUG CSS: is_tax(column_tag): ' . (is_tax('column_tag') ? 'YES' : 'NO') . ' -->';
+  }
+
+  if ($should_load_columns_css) {
+    wp_css('columns-css', '/assets/css/columns.css');
+  }
+
 
   $translation_array = array(
     'templateUrl' => get_stylesheet_directory_uri(),

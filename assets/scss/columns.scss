@@ -1,0 +1,475 @@
+.ScrollSmoother-wrapper {
+  z-index: -1;
+}
+
+.ColumnDetail {
+  margin: 15rem 10rem 7.5rem;
+  color: #8e8e8e;
+
+  @media screen and (max-width: 699px) {
+    margin: 5rem 0;
+  }
+
+  .header {
+    @media screen and (max-width: 699px) {
+      padding: 0 2rem;
+    }
+  }
+
+  .tags {
+    font-size: 6.4rem;
+    font-family: oswald, sans-serif;
+    font-weight: 200;
+    color: white;
+    @media screen and (max-width: 699px) {
+      font-size: 3.2rem;
+    }
+  }
+
+  .date {
+    font-size: 1.2rem;
+    font-family: oswald, sans-serif;
+    font-weight: 200;
+  }
+
+  .name {
+    font-size: 3.1rem;
+    @media screen and (max-width: 699px) {
+      font-size: 2.5rem;
+    }
+  }
+
+  .title {
+    font-size: 3.1rem;
+    @media screen and (max-width: 699px) {
+      font-size: 2.5rem;
+    }
+  }
+
+  .coverImage {
+    position: relative;
+    display: grid;
+    gap: 0;
+    margin-top: 1rem;
+    z-index: -1;
+    @media screen and (max-width: 699px) {
+      margin-top: 2rem;
+    }
+  }
+
+  .coverImageText {
+    font-size: 10rem;
+    color: white;
+    font-family: oswald, sans-serif;
+    font-weight: 200;
+    color: white;
+    line-height: 1;
+    text-align: center;
+    margin-top: -0.5rem;
+    @media screen and (max-width: 699px) {
+      font-size: 5rem;
+    }
+  }
+
+  .article {
+    margin: 8rem 0 4rem;
+    font-size: 1.5rem;
+    display: grid;
+    gap: 3rem;
+    @media screen and (max-width: 699px) {
+      margin: 4rem 0 2rem;
+      gap: 2rem;
+      padding: 0 2rem;
+      font-size: 1.2rem;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      @media screen and (max-width: 699px) {
+        font-size: 2.2rem;
+        font-weight: bold;
+      }
+    }
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 500;
+      @media screen and (max-width: 699px) {
+        font-size: 2rem;
+      }
+    }
+    h3 {
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+    p {
+      line-height: 2.4;
+    }
+    ul {
+      list-style: disc;
+      @media screen and (max-width: 699px) {
+        margin-left: 2rem;
+      }
+    }
+    ol {
+      list-style: auto;
+      @media screen and (max-width: 699px) {
+        margin-left: 2rem;
+      }
+    }
+    figure {
+      margin: 4rem 0;
+      @media screen and (max-width: 699px) {
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-block: 1rem;
+      }
+    }
+    figure.aligncenter {
+      margin-inline: auto;
+      @media screen and (max-width: 699px) {
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-block: 1rem;
+      }
+    }
+  }
+
+  .profile {
+    background: white;
+    padding: 3rem 2rem;
+    font-size: 1.5rem;
+    display: grid;
+    gap: 1rem;
+    height: min-content;
+    margin-top: 5rem;
+
+    @media screen and (max-width: 699px) {
+      margin: 0 2rem;
+      padding: 2rem 1.5rem;
+    }
+
+    &_name {
+      display: flex;
+      align-items: baseline;
+      gap: 2rem;
+      @media screen and (max-width: 699px) {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      &_ja {
+        font-size: 3.2rem;
+        @media screen and (max-width: 699px) {
+          font-size: 2rem;
+        }
+      }
+
+      &_en {
+        font-size: 1.9rem;
+        @media screen and (max-width: 699px) {
+          font-size: 1.2rem;
+        }
+      }
+    }
+
+    &_tag {
+      @media screen and (max-width: 699px) {
+        font-size: 1rem;
+      }
+    }
+
+    &_text {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      text-align: left;
+      @media screen and (max-width: 699px) {
+        font-size: 1rem;
+      }
+    }
+
+    &_sns {
+      display: flex;
+      gap: 2rem;
+
+      li {
+        a {
+          color: #8e8e8e;
+          text-decoration: underline;
+          font-weight: bold;
+          @media screen and (max-width: 699px) {
+            font-size: 1rem;
+          }
+        }
+      }
+    }
+  }
+
+  .pageNation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16rem;
+    padding: 0 2rem;
+    @media screen and (max-width: 699px) {
+      margin-top: 4rem;
+    }
+
+    a {
+      font-size: 2.1rem;
+      color: #8e8e8e;
+      cursor: pointer;
+      @media screen and (max-width: 699px) {
+        font-size: 1rem;
+      }
+    }
+
+    li.disabled a {
+      opacity: 0.4;
+      pointer-events: none;
+    }
+  }
+
+  .archive {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    margin: 15rem 0;
+    @media screen and (max-width: 699px) {
+      gap: 2rem;
+      margin: 5rem 0;
+      padding: 0 2rem;
+      flex-direction: column;
+    }
+  }
+}
+
+.ColumnArchive {
+  margin: 12rem 10rem 7.5rem;
+  color: #8e8e8e;
+
+  @media screen and (max-width: 699px) {
+    margin: 6rem 0;
+    padding: 0 2rem;
+  }
+
+  .header {
+    padding: 0 2rem;
+    @media screen and (max-width: 699px) {
+      padding: 0;
+    }
+
+    .latest {
+      margin-bottom: 8rem;
+      @media screen and (max-width: 699px) {
+        margin-bottom: 4rem;
+      }
+      &_title {
+        font-family: oswald, sans-serif;
+        font-size: 4.8rem;
+        font-weight: 200;
+        color: white;
+        text-align: center;
+        margin-bottom: 1rem;
+        color: rgba(255, 255, 255, 0.5);
+        @media screen and (max-width: 699px) {
+          font-size: 2.4rem;
+          margin-top: 2rem;
+        }
+      }
+      .Column_card {
+        margin-inline: auto;
+      }
+    }
+
+    .title {
+      font-family: oswald, sans-serif;
+      font-size: 12rem;
+      font-weight: 200;
+      color: rgba(255, 255, 255, 0.5);
+      text-align: center;
+      @media screen and (max-width: 699px) {
+        font-size: 3.2rem;
+      }
+    }
+
+    .filter {
+      background: white;
+      padding: 2rem 4rem;
+      color: #8e8e8e;
+      margin-top: 4rem;
+      @media screen and (max-width: 699px) {
+        padding: 2rem;
+        margin-top: 2rem;
+      }
+
+      &_header {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      &_title {
+        font-family: oswald, sans-serif;
+        font-size: 2.8rem;
+        font-weight: 200;
+        letter-spacing: 0.1rem;
+        @media screen and (max-width: 699px) {
+          font-size: 1.4rem;
+        }
+      }
+
+      &_button {
+        border: 1px solid #8e8e8e;
+        border-radius: 100vh;
+        display: grid;
+        place-items: center;
+        line-height: 1;
+        color: #8e8e8e;
+        padding: 1rem 1.2rem;
+        height: min-content;
+        @media screen and (max-width: 699px) {
+          font-size: 0.7rem;
+          padding: 0.5rem 0.6rem;
+        }
+      }
+
+      &_list {
+        display: flex;
+        gap: 1rem;
+        margin-top: 1rem;
+        a {
+          font-family: oswald, sans-serif;
+          font-weight: 200;
+          color: #8e8e8e;
+          font-size: 1.8rem;
+          letter-spacing: 0.1rem;
+          @media screen and (max-width: 699px) {
+            font-size: 0.9rem;
+          }
+        }
+      }
+    }
+
+    .tag {
+      font-family: oswald, sans-serif;
+      font-size: 4.8rem;
+      font-weight: 200;
+      letter-spacing: 0.1rem;
+      margin-top: 4rem;
+      text-decoration: underline;
+    }
+  }
+
+  .posts_title {
+    font-family: oswald, sans-serif;
+    font-size: 4.8rem;
+    font-weight: 200;
+    color: white;
+    text-align: center;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+    color: rgba(255, 255, 255, 0.5);
+    @media screen and (max-width: 699px) {
+      font-size: 2.4rem;
+    }
+  }
+
+  .content {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    @media screen and (max-width: 699px) {
+      grid-template-columns: 1fr;
+      margin-top: 2rem;
+    }
+
+    .Column_card {
+      width: unset;
+    }
+  }
+
+  .pagenation {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+
+    a {
+      font-family: oswald, sans-serif;
+      font-size: 3rem;
+      color: #8e8e8e;
+    }
+    a.current {
+      text-decoration: underline;
+    }
+  }
+}
+
+.Column {
+  &_card {
+    position: relative;
+    aspect-ratio: 1;
+    width: 49.3rem;
+    @media screen and (max-width: 699px) {
+      width: unset;
+    }
+
+    &_image {
+      position: absolute;
+      width: 100;
+      height: 100%;
+      img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    &_info {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      background: rgba(155, 155, 155, 0.54);
+      color: white;
+      width: 100%;
+      padding: 2rem;
+      @media screen and (max-width: 699px) {
+        padding: 1rem 2rem;
+      }
+    }
+
+    &_date {
+      font-size: 1.2rem;
+      position: absolute;
+      top: 2rem;
+      right: 2rem;
+      font-weight: 400;
+      @media screen and (max-width: 699px) {
+        font-size: 0.6rem;
+        top: 1rem;
+      }
+    }
+
+    &_tag {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: white;
+      @media screen and (max-width: 699px) {
+        font-size: 0.7rem;
+      }
+    }
+
+    &_name {
+      font-size: 2.2rem;
+      @media screen and (max-width: 699px) {
+        font-size: 1.3rem;
+      }
+    }
+
+    &_title {
+      font-size: 1.8rem;
+      @media screen and (max-width: 699px) {
+        font-size: 0.9rem;
+      }
+    }
+  }
+}
